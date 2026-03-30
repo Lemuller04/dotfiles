@@ -1,0 +1,126 @@
+{
+    "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+    "logo": {
+        "type": "kitty",
+        "source": "$(find ~/.config/fastfetch/logos/ -type f | shuf -n 1)",
+        "width": 55
+    },
+    "display": {
+        "disableLinewrap": true,
+        "separator": "",
+        "key": {
+            "width": 12
+        }
+    },
+    "modules": [
+        "break",
+        {
+            "type": "title",
+            "format": "{#35}󰄛 {#}{#1;35}{user-name}{#}{#37}@{#}{#1;35}{host-name}{#}{#35} 󰄛 {#}"
+        },
+        {
+            "type": "custom",
+            "format": "{#37}────────────────────────────────────────────────────────────────────{#}"
+        },
+        {
+            "type": "custom",
+            "format": "{#36}┌── // KERNEL_GHOST [ROOT]{#}"
+        },
+        {
+            "type": "os",
+            "key": "{#36}│ ├─{#} {#35}󰣇 OS",
+            "format": " {#37}  {name} {arch}"
+        },
+        {
+            "type": "kernel",
+            "key": "{#36}│ ├─{#} {#35}󰒄 KRN",
+            "format": " {#37}  {release}"
+        },
+        {
+            "type": "packages",
+            "key": "{#36}│ ├─{#} {#35}󰏖 PKG",
+            "format": " {#37}  {all}"
+        },
+        {
+            "type": "shell",
+            "key": "{#36}│ ├─{#} {#35}󱆃 SHL  ",
+            "format": " {#37}  {pretty-name} {version}"
+        },
+        {
+            "type": "disk",
+            "folders": "/",
+            "key": "{#36}│ └─{#} {#35} AGE  ",
+            "format": " {#37}  {days} days"
+        },
+        {
+            "type": "custom",
+            "format": "{#36}└───────────────────────────────────────────────────────────────────{#}"
+        },
+        {
+            "type": "custom",
+            "format": "{#35}┌── // VISUAL_DREAM [SIGHT]{#}"
+        },
+        {
+            "type": "wm",
+            "key": "{#35}│ ├─{#} {#36} WM   ",
+            "format": " {#37}  {pretty-name} {version} ({protocol-name})"
+        },
+        {
+            "type": "terminal",
+            "key": "{#35}│ ├─{#} {#36} TRM  ",
+            "format": " {#37}  {pretty-name} {version}"
+        },
+        {
+            "type": "terminalfont",
+            "key": "{#35}│ ├─{#} {#36}󰛖 FNT  ",
+            "format": " {#37}  {combined}"
+        },
+        {
+            "type": "uptime",
+            "key": "{#35}│ ├─{#} {#36}󱎫 UPT  ",
+            "format": " {#37}  {formatted}"
+        },
+        {
+            "type": "media",
+            "key": "{#35}│ └─{#} {#36}󰝚 MSG  ",
+            "format": " {#37}  {artist} - {title}"
+        },
+        {
+            "type": "custom",
+            "format": "{#35}└───────────────────────────────────────────────────────────────────{#}"
+        },
+        {
+            "type": "custom",
+            "format": "{#33}┌── // PULSE_ENGINE [HEART]{#}"
+        },
+        {
+            "type": "cpu",
+            "key": "{#33}│ ├─{#} {#1;31} CPU  ",
+            "format": " {#37}  {name} @ {freq-base}"
+        },
+        {
+            "type": "gpu",
+            "key": "{#33}│ ├─{#} {#1;31}󰢮 GPU  ",
+            "format": " {#37}  {name}"
+        },
+        {
+            "type": "disk",
+            "key": "{#33}│ ├─{#} {#1;31}󰋊 DSK  ",
+            "format": " {#37}  {size-used} / {size-total} ({size-percentage})"
+        },
+        {
+            "type": "memory",
+            "key": "{#33}│ └─{#} {#1;31} RAM  ",
+            "format": " {#37}  {used} / {total} ({percentage})"
+        },
+        {
+            "type": "custom",
+            "format": "{#33}└───────────────────────────────────────────────────────────────────{#}"
+        },
+        // "break",
+        // {
+        //     "type": "custom",
+        //     "format": " {#90}  {#31}  {#35}  {#33}  {#34}  {#35}  {#36}  {#37}  {#38}  {#39}         {#38}  {#37}  {#36}  {#35}  {#34}  {#33}  {#35}  {#31}  {#90} "
+        // }
+    ]
+}

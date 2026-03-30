@@ -1,0 +1,5 @@
+# Neovim swap files and logs
+*.swp
+*.swo
+undo/
+*.log

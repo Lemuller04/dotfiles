@@ -1,0 +1,18 @@
+# caches
+.cache/
+*.log
+
+# secrets
+*.secret
+*.key
+*.pem
+
+# system files
+.DS_Store
+Thumbs.db
+
+# neovim
+lazy-lock.json
+
+# fastfetch
+fastfetch/logos/*

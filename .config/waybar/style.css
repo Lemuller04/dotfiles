@@ -1,0 +1,161 @@
+/* --- Sakura Pink Cozy Waybar --- */
+
+* {
+    font-family: "FiraCodeMono Nerd Font", "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 14px;
+    border: none;
+}
+
+/* --- Floating Bar --- */
+window#waybar {
+    background: rgba(30, 30, 46, 0.55);
+    color: #f5c2e7;
+    border-radius: 30px;
+    border: 1px solid rgba(245, 194, 231, 0.15);
+}
+
+/* --- Common Module Style --- */
+#workspaces,
+#clock,
+#cpu,
+#memory,
+#pulseaudio,
+#tray,
+#temperature,
+#custom-updates,
+#custom-notification {
+    padding: 4px 14px;
+    margin: 4px;
+    border-radius: 18px;
+
+    background: rgba(49, 50, 68, 0.55);
+    border: 1px solid rgba(245, 194, 231, 0.15);
+    box-shadow: 0 0 8px rgba(245, 194, 231, 0.08);
+}
+
+/* --- Workspaces --- */
+#workspaces {
+    margin-left: 8px;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    color: #f5c2e7;
+    border-radius: 10px;
+}
+
+#workspaces button.active {
+    background: #f5c2e7;
+    color: #1e1e2e;
+    box-shadow: 0 0 12px rgba(245, 194, 231, 0.6);
+}
+
+/* --- Clock --- */
+#clock.time {
+    background: transparent;
+    font-size: 16px;
+    color: #f5c2e7;
+}
+
+#clock.date {
+    color: #f2a7c6;
+}
+
+/* --- Player Module --- */
+#custom-playerctl {
+    background: rgba(49, 50, 68, 0.5);
+    border-radius: 25px;
+    padding: 4px 18px;
+    margin: 4px 10px;
+    border: 1px solid rgba(245, 194, 231, 0.2);
+    color: #f5c2e7;
+}
+
+/* --- Tray --- */
+#tray {
+    padding: 4px 10px;
+}
+
+#tray>widget {
+    margin: 0 4px;
+}
+
+/* --- Updates --- */
+#custom-updates {
+    color: #fab387;
+    font-weight: bold;
+}
+
+/* --- Notifications --- */
+#custom-notification {
+    color: #f5c2e7;
+}
+
+/* --- Temperature --- */
+#temperature {
+    color: #eba0ac;
+}
+
+#temperature.critical {
+    background-color: #f38ba8;
+    color: #1e1e2e;
+}
+
+/* --- CPU + Temp Merge --- */
+#cpu {
+    margin-right: 0;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+#temperature {
+    margin-left: 0;
+    border-left: none;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+}
+
+/* --- Power Drawer --- */
+#group-drawer {
+    background: rgba(49, 50, 68, 0.5);
+    border: 1px solid rgba(245, 194, 231, 0.25);
+    border-radius: 20px;
+    margin: 4px;
+    padding: 0 6px;
+}
+
+#custom-power {
+    color: #f38ba8;
+    padding: 0 10px;
+}
+
+#custom-lock {
+    color: #f5c2e7;
+}
+
+#custom-reboot {
+    color: #fab387;
+}
+
+#custom-shutdown {
+    color: #f38ba8;
+}
+
+#custom-lock,
+#custom-reboot,
+#custom-shutdown {
+    font-size: 16px;
+    padding: 0 8px;
+}
+
+/* --- Hover Effects (Very Cozy) --- */
+#workspaces button:hover,
+#cpu:hover,
+#memory:hover,
+#pulseaudio:hover,
+#temperature:hover,
+#custom-updates:hover,
+#custom-notification:hover {
+    background: rgba(245, 194, 231, 0.15);
+    transition: all 0.2s ease;
+}

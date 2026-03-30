@@ -1,0 +1,36 @@
+[general]
+# Open in a window (not fullscreen) so you can see your desktop
+fullscreen = false
+
+# Initial tool to use (arrow is usually best for quick notes)
+initial-tool = "arrow"
+
+# Behavior: Exit immediately after you copy or save
+early-exit = true
+early-exit-save-as = true
+
+# The command Satty uses to talk to your clipboard
+copy-command = "wl-copy"
+
+# Where files go by default when you hit Save (adjust path as needed)
+output-filename = "~/Pictures/Screenshots/satty-%Y-%m-%d_%H:%M:%S.png"
+
+# We want to choose to save, so keep this false
+save-after-copy = false
+
+# Set specific actions for your requested keys
+actions-on-enter = ["save-to-clipboard"]
+actions-on-escape = ["exit"]
+
+# Floating hack helps Hyprland treat this as a popup
+floating-hack = true
+
+[color-palette]
+# Your yellow/gold primary color from before
+palette = [
+    "#ffcc00",
+    "#00ffff",
+    "#dc143c",
+    "#008000",
+    "#ff1493",
+]

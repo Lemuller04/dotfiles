@@ -1,0 +1,81 @@
+/* --- Sakura Cozy SwayNC Theme --- */
+
+* {
+  font-family: "FiraCodeMono Nerd Font", "JetBrainsMono Nerd Font";
+  transition: 200ms;
+  color: #cdd6f4;
+}
+
+/* Control Center */
+.control-center {
+  background: rgba(30, 30, 46, 0.85);
+  border-radius: 22px;
+  border: 1px solid rgba(245, 194, 231, 0.25);
+  box-shadow: 0 0 20px rgba(245, 194, 231, 0.08);
+  margin: 10px;
+}
+
+/* Notifications */
+.notification {
+  background: rgba(49, 50, 68, 0.9);
+  border-radius: 16px;
+  margin: 8px;
+  border: 1px solid rgba(245, 194, 231, 0.15);
+}
+
+.notification-content {
+  padding: 12px;
+}
+
+/* Title */
+.summary {
+  color: #f5c2e7;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+/* Body */
+.body {
+  color: #cdd6f4;
+  font-size: 13px;
+}
+
+/* Buttons */
+.widget-title button,
+.widget-dnd switch {
+  background: #45475a;
+  border-radius: 12px;
+  color: #f5c2e7;
+  padding: 6px;
+}
+
+.widget-title button:hover {
+  background: #f5c2e7;
+  color: #1e1e2e;
+}
+
+/* Music widget */
+.widget-mpris {
+  background: rgba(49, 50, 68, 0.6);
+  border-radius: 18px;
+  padding: 12px;
+  margin: 10px;
+  border: 1px solid rgba(245, 194, 231, 0.2);
+}
+
+.widget-mpris-title {
+  color: #f5c2e7;
+  font-weight: bold;
+}
+
+.widget-mpris-subtitle {
+  color: #cba6f7;
+}
+
+/* Close button */
+.close-button {
+  background: #f38ba8;
+  color: #1e1e2e;
+  border-radius: 100%;
+  margin: 5px;
+}
