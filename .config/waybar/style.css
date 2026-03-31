@@ -24,7 +24,7 @@ window#waybar {
 #temperature,
 #custom-updates,
 #custom-notification {
-    padding: 4px 14px;
+    padding: 2px 14px;
     margin: 4px;
     border-radius: 18px;
 
@@ -53,7 +53,7 @@ window#waybar {
 /* --- Clock --- */
 #clock.time {
     background: transparent;
-    font-size: 16px;
+    font-size: 14px;
     color: #f5c2e7;
 }
 
@@ -129,6 +129,10 @@ window#waybar {
     padding: 0 10px;
 }
 
+#custom-quit {
+    color: #f5c2e7;
+}
+
 #custom-lock {
     color: #f5c2e7;
 }
@@ -141,6 +145,7 @@ window#waybar {
     color: #f38ba8;
 }
 
+#custom-quit,
 #custom-lock,
 #custom-reboot,
 #custom-shutdown {
@@ -149,13 +154,20 @@ window#waybar {
 }
 
 /* --- Hover Effects (Very Cozy) --- */
-#workspaces button:hover,
 #cpu:hover,
 #memory:hover,
 #pulseaudio:hover,
 #temperature:hover,
+#custom-playerctl:hover,
 #custom-updates:hover,
 #custom-notification:hover {
     background: rgba(245, 194, 231, 0.15);
+    transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+    background: #f5c2e7;
+    color: #1e1e2e;
+    box-shadow: 0 0 12px rgba(245, 194, 231, 0.6);
     transition: all 0.2s ease;
 }

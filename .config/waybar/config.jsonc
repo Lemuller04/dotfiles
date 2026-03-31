@@ -5,7 +5,6 @@
     "exclusive": true,
     "passthrough": false,
     "gtk-layer-shell": true,
-    "height": 40,
     "spacing": 4,
     "margin-top": 5,
     "margin-left": 10,
@@ -24,7 +23,6 @@
         "temperature",
         "memory",
         "pulseaudio",
-        "custom/updates",
         "custom/notification",
         "tray",
         "group/drawer" 
@@ -64,15 +62,6 @@
         "on-click": "playerctl play-pause",
         "on-scroll-up": "playerctl next",
         "on-scroll-down": "playerctl previous"
-    },
-
-    "custom/updates": {
-        "format": "󰚰 {}",
-        "exec": "checkupdates | wc -l",
-        "exec-if": "exit 0",
-        "interval": 3600, // Check every hour
-        "on-click": "kitty -e sudo pacman -Syu",
-        "signal": 8
     },
 
     "cpu": {
