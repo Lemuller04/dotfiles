@@ -13,11 +13,6 @@ Theme: Cozy Sakura Pink
 - Fish
 - Neovim
 
-## Installation
-git clone https://github.com/Lemuller04/dotfiles.git
-cd dotfiles
-./install.sh
-
 ## Dependencies
 hyprland
 waybar
