@@ -1,7 +1,6 @@
-# Sakura Hyprland Dotfiles
+# Hyprland Dotfiles
 
 Hyprland + Waybar + Rofi + Kitty + Neovim setup
-Theme: Cozy Sakura Pink
 
 ## Components
 - Hyprland
