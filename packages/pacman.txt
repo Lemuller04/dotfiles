@@ -1,0 +1,11 @@
+firefox
+git
+hyprland
+waybar
+rofi
+neovim
+steam
+kitty
+fzf
+ripgrep
+fastfetch

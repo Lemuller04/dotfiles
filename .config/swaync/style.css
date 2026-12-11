@@ -1,81 +1,232 @@
-/* --- Sakura Cozy SwayNC Theme --- */
+/* ==========================================================
+ * Rain Cabin SwayNC
+ * ========================================================== */
+
+@define-color bg rgba(29, 30, 40, 0.94);
+@define-color surface rgba(41, 43, 55, 0.70);
+@define-color surface-light rgba(52, 55, 69, 0.82);
+
+@define-color border rgba(185, 190, 202, 0.12);
+@define-color border-strong rgba(216, 208, 200, 0.20);
+
+@define-color text #d9d5d2;
+@define-color text-muted #9da3b3;
+
+@define-color accent #d8d0c8;
+@define-color critical #b07d7d;
+
+
 
 * {
-  font-family: "FiraCodeMono Nerd Font", "JetBrainsMono Nerd Font";
-  transition: 200ms;
-  color: #cdd6f4;
+
+  font-family:
+    "Maple Mono",
+    "JetBrainsMono Nerd Font",
+    "FiraCode Nerd Font";
+
+  color: @text;
+
+  transition: 180ms;
 }
 
-/* Control Center */
+
+/* ==========================================================
+ * Control Center
+ * ========================================================== */
+
 .control-center {
-  background: rgba(30, 30, 46, 0.85);
-  border-radius: 22px;
-  border: 1px solid rgba(245, 194, 231, 0.25);
-  box-shadow: 0 0 20px rgba(245, 194, 231, 0.08);
-  margin: 10px;
-}
 
-/* Notifications */
-.notification {
-  background: rgba(49, 50, 68, 0.9);
-  border-radius: 16px;
-  margin: 8px;
-  border: 1px solid rgba(245, 194, 231, 0.15);
-}
+  background: @bg;
 
-.notification-content {
+  border-radius: 18px;
+
+  border: 1px solid @border;
+
   padding: 12px;
 }
 
-/* Title */
+
+/* ==========================================================
+ * Notification Card
+ * ========================================================== */
+
+.notification {
+
+  background: @surface;
+
+  border-radius: 14px;
+
+  border: 1px solid transparent;
+
+  margin: 8px 0;
+}
+
+.notification:hover {
+
+  background: @surface-light;
+
+  border-color: @border;
+}
+
+
+.notification-content {
+
+  padding: 14px;
+}
+
+
+/* ==========================================================
+ * Header
+ * ========================================================== */
+
 .summary {
-  color: #f5c2e7;
-  font-size: 15px;
-  font-weight: bold;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  color: @text;
 }
 
-/* Body */
 .body {
-  color: #cdd6f4;
+
   font-size: 13px;
+
+  color: @text-muted;
+
+  margin-top: 6px;
 }
 
-/* Buttons */
-.widget-title button,
-.widget-dnd switch {
-  background: #45475a;
-  border-radius: 12px;
-  color: #f5c2e7;
-  padding: 6px;
+
+/* ==========================================================
+ * Images
+ * ========================================================== */
+
+.image {
+
+  border-radius: 10px;
+}
+
+
+/* ==========================================================
+ * Title Widget
+ * ========================================================== */
+
+.widget-title {
+
+  padding-bottom: 10px;
+}
+
+.widget-title label {
+
+  font-size: 16px;
+
+  font-weight: 600;
+}
+
+
+.widget-title button {
+
+  background: @surface;
+
+  border-radius: 10px;
+
+  padding: 6px 12px;
+
+  color: @text;
 }
 
 .widget-title button:hover {
-  background: #f5c2e7;
-  color: #1e1e2e;
+
+  background: @surface-light;
 }
 
-/* Music widget */
+
+/* ==========================================================
+ * DND
+ * ========================================================== */
+
+.widget-dnd {
+
+  margin: 10px 0;
+}
+
+.widget-dnd switch {
+
+  background: @surface;
+
+  border-radius: 999px;
+}
+
+.widget-dnd switch slider {
+
+  background: @accent;
+
+  border-radius: 999px;
+}
+
+
+/* ==========================================================
+ * MPRIS
+ * ========================================================== */
+
 .widget-mpris {
-  background: rgba(49, 50, 68, 0.6);
-  border-radius: 18px;
-  padding: 12px;
-  margin: 10px;
-  border: 1px solid rgba(245, 194, 231, 0.2);
+
+  background: @surface;
+
+  border-radius: 14px;
+
+  padding: 14px;
+
+  margin: 8px 0;
 }
 
 .widget-mpris-title {
-  color: #f5c2e7;
-  font-weight: bold;
+
+  color: @text;
+
+  font-weight: 600;
 }
 
 .widget-mpris-subtitle {
-  color: #cba6f7;
+
+  color: @text-muted;
 }
 
-/* Close button */
+
+/* ==========================================================
+ * Close Button
+ * ========================================================== */
+
 .close-button {
-  background: #f38ba8;
-  color: #1e1e2e;
-  border-radius: 100%;
-  margin: 5px;
+
+  background: transparent;
+
+  color: @text-muted;
+
+  border-radius: 999px;
+}
+
+.close-button:hover {
+
+  background: rgba(176, 125, 125, 0.12);
+
+  color: @critical;
+}
+
+
+/* ==========================================================
+ * Scrollbar
+ * ========================================================== */
+
+.control-center scrollbar {
+
+  background: transparent;
+}
+
+.control-center scrollbar slider {
+
+  background: rgba(216, 208, 200, 0.10);
+
+  border-radius: 999px;
 }

@@ -1,0 +1,8 @@
+hl.on("hyprland.start", function()
+  hl.exec_cmd("waybar")
+  hl.exec_cmd("discord")
+  hl.exec_cmd("steam")
+  hl.exec_cmd("swaync")
+  hl.exec_cmd("hyprpaper")
+  hl.exec_cmd("hyprctl setcursor Bibata-Modern-Ice 24")
+end)

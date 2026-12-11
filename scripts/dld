@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+
+$HOME/programming/dld/dld_venv/bin/python $HOME/programming/dld/yt_download.py a $1 $HOME/Music/

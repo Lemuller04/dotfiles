@@ -9,11 +9,14 @@ return {
 		configs.setup({
 			ensure_installed = {
 				"c", "lua", "vim", "vimdoc", "query", "javascript", "html", "bash", "c_sharp", "cpp", "java", "php", "python",
-				"typescript", "css"
+				"typescript", "css", "markdown", "markdown_inline"
 			},
 			sync_install = false,
 			auto_install = true,
-			highlight = { enable = true },
+			highlight = {
+				enable = true,
+				additional_vim_regex_highlighting = { "markdown" }
+			},
 			indent = { enable = true },
 
 			incremental_selection = {

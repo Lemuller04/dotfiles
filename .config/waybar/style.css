@@ -1,173 +1,331 @@
-/* --- Sakura Pink Cozy Waybar --- */
+/* ===========================================================
+ * Rain Cabin Waybar
+ * Inspired by misty forests, weathered stone and warm light.
+ * =========================================================== */
+
+
+/* -----------------------------------------------------------
+ * Palette
+ * ----------------------------------------------------------- */
+
+@define-color bg rgba(29, 30, 40, 0.84);
+@define-color surface rgba(41, 43, 55, 0.55);
+@define-color surface-hover rgba(52, 55, 69, 0.70);
+
+@define-color border rgba(185, 190, 202, 0.12);
+@define-color border-strong rgba(216, 208, 200, 0.24);
+
+@define-color text #d9d5d2;
+@define-color text-muted #9da3b3;
+
+@define-color accent #d8d0c8;
+@define-color warning #c4b08b;
+@define-color critical #b07d7d;
+
+
+/* -----------------------------------------------------------
+ * Global
+ * ----------------------------------------------------------- */
 
 * {
-    font-family: "FiraCodeMono Nerd Font", "JetBrainsMono Nerd Font", sans-serif;
-    font-size: 14px;
+    font-family: "Maple Mono", "JetBrainsMono Nerd Font", "FiraCode Nerd Font Mono";
+    font-size: 15px;
+
     border: none;
+    border-radius: 0;
+
+    min-height: 0;
+
+    transition-property: background-color, color, border-color;
+    transition-duration: 180ms;
 }
 
-/* --- Floating Bar --- */
+
+/* -----------------------------------------------------------
+ * Window
+ * ----------------------------------------------------------- */
+
 window#waybar {
-    background: rgba(30, 30, 46, 0.55);
-    color: #f5c2e7;
-    border-radius: 30px;
-    border: 1px solid rgba(245, 194, 231, 0.15);
+
+    background: @bg;
+
+    color: @text;
+
+    border: 1px solid @border;
+
+    border-radius: 18px;
+
+    box-shadow:
+        inset 0 1px rgba(255, 255, 255, 0.03),
+        0 6px 20px rgba(0, 0, 0, 0.20);
 }
 
-/* --- Common Module Style --- */
-#workspaces,
+
+/* -----------------------------------------------------------
+ * Shared module style
+ * ----------------------------------------------------------- */
+
 #clock,
 #cpu,
 #memory,
+#temperature,
 #pulseaudio,
 #tray,
-#temperature,
-#custom-updates,
-#custom-notification {
-    padding: 2px 14px;
-    margin: 4px;
-    border-radius: 18px;
+#custom-playerctl,
+#custom-notification,
+#group-drawer {
 
-    background: rgba(49, 50, 68, 0.55);
-    border: 1px solid rgba(245, 194, 231, 0.15);
-    box-shadow: 0 0 8px rgba(245, 194, 231, 0.08);
+    background: transparent;
+
+    color: @text;
+
+    margin: 6px 2px;
+
+    padding: 2px 12px;
+
+    border-radius: 12px;
 }
 
-/* --- Workspaces --- */
+
+/* -----------------------------------------------------------
+ * Hover
+ * ----------------------------------------------------------- */
+
+#clock:hover,
+#cpu:hover,
+#memory:hover,
+#temperature:hover,
+#pulseaudio:hover,
+#tray:hover,
+#custom-playerctl:hover,
+#custom-notification:hover,
+#group-drawer:hover {
+
+    background: @surface;
+}
+
+
+/* -----------------------------------------------------------
+ * Workspaces
+ * ----------------------------------------------------------- */
+
 #workspaces {
+
     margin-left: 8px;
+    margin-right: 12px;
+
+    padding: 4px;
+
+    background: transparent;
 }
 
 #workspaces button {
-    padding: 0 6px;
-    color: #f5c2e7;
+
+    color: @text-muted;
+
+    padding: 4px 9px;
+
+    margin: 0 2px;
+
     border-radius: 10px;
-}
 
-#workspaces button.active {
-    background: #f5c2e7;
-    color: #1e1e2e;
-    box-shadow: 0 0 12px rgba(245, 194, 231, 0.6);
-}
-
-/* --- Clock --- */
-#clock.time {
     background: transparent;
-    font-size: 14px;
-    color: #f5c2e7;
-}
-
-#clock.date {
-    color: #f2a7c6;
-}
-
-/* --- Player Module --- */
-#custom-playerctl {
-    background: rgba(49, 50, 68, 0.5);
-    border-radius: 25px;
-    padding: 4px 18px;
-    margin: 4px 10px;
-    border: 1px solid rgba(245, 194, 231, 0.2);
-    color: #f5c2e7;
-}
-
-/* --- Tray --- */
-#tray {
-    padding: 4px 10px;
-}
-
-#tray>widget {
-    margin: 0 4px;
-}
-
-/* --- Updates --- */
-#custom-updates {
-    color: #fab387;
-    font-weight: bold;
-}
-
-/* --- Notifications --- */
-#custom-notification {
-    color: #f5c2e7;
-}
-
-/* --- Temperature --- */
-#temperature {
-    color: #eba0ac;
-}
-
-#temperature.critical {
-    background-color: #f38ba8;
-    color: #1e1e2e;
-}
-
-/* --- CPU + Temp Merge --- */
-#cpu {
-    margin-right: 0;
-    border-top-right-radius: 0;
-    border-bottom-right-radius: 0;
-}
-
-#temperature {
-    margin-left: 0;
-    border-left: none;
-    border-top-left-radius: 0;
-    border-bottom-left-radius: 0;
-}
-
-/* --- Power Drawer --- */
-#group-drawer {
-    background: rgba(49, 50, 68, 0.5);
-    border: 1px solid rgba(245, 194, 231, 0.25);
-    border-radius: 20px;
-    margin: 4px;
-    padding: 0 6px;
-}
-
-#custom-power {
-    color: #f38ba8;
-    padding: 0 10px;
-}
-
-#custom-quit {
-    color: #f5c2e7;
-}
-
-#custom-lock {
-    color: #f5c2e7;
-}
-
-#custom-reboot {
-    color: #fab387;
-}
-
-#custom-shutdown {
-    color: #f38ba8;
-}
-
-#custom-quit,
-#custom-lock,
-#custom-reboot,
-#custom-shutdown {
-    font-size: 16px;
-    padding: 0 8px;
-}
-
-/* --- Hover Effects (Very Cozy) --- */
-#cpu:hover,
-#memory:hover,
-#pulseaudio:hover,
-#temperature:hover,
-#custom-playerctl:hover,
-#custom-updates:hover,
-#custom-notification:hover {
-    background: rgba(245, 194, 231, 0.15);
-    transition: all 0.2s ease;
 }
 
 #workspaces button:hover {
-    background: #f5c2e7;
-    color: #1e1e2e;
-    box-shadow: 0 0 12px rgba(245, 194, 231, 0.6);
-    transition: all 0.2s ease;
+
+    background: @surface;
+
+    color: @text;
+}
+
+#workspaces button.active {
+
+    color: @accent;
+
+    background: rgba(216, 208, 200, 0.08);
+
+    border: 1px solid @border-strong;
+}
+
+#workspaces button.urgent {
+
+    color: @critical;
+}
+
+
+/* -----------------------------------------------------------
+ * Clock
+ * ----------------------------------------------------------- */
+
+#clock {
+
+    font-weight: 500;
+
+    letter-spacing: 0.4px;
+
+    color: @text;
+}
+
+
+/* -----------------------------------------------------------
+ * Music
+ * ----------------------------------------------------------- */
+
+#custom-playerctl {
+
+    min-width: 360px;
+
+    color: @text-muted;
+
+    font-style: italic;
+}
+
+#custom-playerctl.Playing {
+
+    color: @text;
+}
+
+#custom-playerctl.Paused {
+
+    color: @text-muted;
+
+    opacity: 0.55;
+}
+
+
+/* -----------------------------------------------------------
+ * System modules
+ * ----------------------------------------------------------- */
+
+#cpu,
+#memory,
+#temperature,
+#pulseaudio {
+
+    color: @text;
+}
+
+#temperature.critical {
+
+    color: @critical;
+}
+
+#pulseaudio.muted {
+
+    color: @text-muted;
+}
+
+
+/* -----------------------------------------------------------
+ * Tray
+ * ----------------------------------------------------------- */
+
+#tray {
+
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+#tray>widget {
+
+    margin: 0 3px;
+}
+
+
+/* -----------------------------------------------------------
+ * Notifications
+ * ----------------------------------------------------------- */
+
+#custom-notification {
+
+    color: @text-muted;
+}
+
+#custom-notification:hover {
+
+    color: @text;
+}
+
+
+/* -----------------------------------------------------------
+ * Drawer
+ * ----------------------------------------------------------- */
+
+#group-drawer {
+
+    margin-right: 8px;
+
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+#custom-power {
+
+    color: @accent;
+
+    padding-right: 8px;
+}
+
+#custom-lock,
+#custom-quit,
+#custom-reboot,
+#custom-shutdown {
+
+    color: @text-muted;
+
+    padding: 0 8px;
+}
+
+#custom-lock:hover,
+#custom-quit:hover,
+#custom-reboot:hover {
+
+    color: @text;
+}
+
+#custom-shutdown:hover {
+
+    color: @critical;
+}
+
+
+/* -----------------------------------------------------------
+ * Tooltips
+ * ----------------------------------------------------------- */
+
+tooltip {
+
+    background: rgba(29, 30, 40, 0.96);
+
+    border: 1px solid @border;
+
+    border-radius: 12px;
+
+    color: @text;
+
+    padding: 8px;
+}
+
+tooltip label {
+
+    color: @text;
+}
+
+
+/* -----------------------------------------------------------
+ * Small animations
+ * ----------------------------------------------------------- */
+
+#workspaces button,
+#clock,
+#cpu,
+#memory,
+#temperature,
+#pulseaudio,
+#custom-playerctl,
+#custom-notification,
+#group-drawer {
+
+    transition: all 180ms ease;
 }

@@ -1,126 +1,160 @@
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+
     "logo": {
         "type": "kitty",
         "source": "$(find ~/.config/fastfetch/logos/ -type f | shuf -n 1)",
-        "width": 55
+        "width": 40
     },
+
     "display": {
         "disableLinewrap": true,
-        "separator": "",
+        "separator": "  ",
         "key": {
             "width": 12
         }
     },
+
     "modules": [
-        "break",
         {
             "type": "title",
-            "format": "{#35}󰄛 {#}{#1;35}{user-name}{#}{#37}@{#}{#1;35}{host-name}{#}{#35} 󰄛 {#}"
+            "format": "{#223}󰄛 {user-name}@{host-name} {#}"
         },
+
         {
             "type": "custom",
-            "format": "{#37}────────────────────────────────────────────────────────────────────{#}"
+            "format": "{#240}──────────────────────────────────────────────────────────────{#}"
         },
+
         {
             "type": "custom",
-            "format": "{#36}┌── // KERNEL_GHOST [ROOT]{#}"
+            "format": "{#223}Foundation{#}"
         },
+
         {
             "type": "os",
-            "key": "{#36}│ ├─{#} {#35}󰣇 OS",
-            "format": " {#37}  {name} {arch}"
+            "key": "{#145}󰣇  OS{#}",
+            "format": " {#252}{name} ({arch}){#}"
         },
+
         {
             "type": "kernel",
-            "key": "{#36}│ ├─{#} {#35}󰒄 KRN",
-            "format": " {#37}  {release}"
+            "key": "{#145}󰒄  Kernel{#}",
+            "format": " {#252}{release}{#}"
         },
+
         {
             "type": "packages",
-            "key": "{#36}│ ├─{#} {#35}󰏖 PKG",
-            "format": " {#37}  {all}"
+            "key": "{#145}󰏖  Packages{#}",
+            "format": " {#252}{all}{#}"
         },
+
         {
             "type": "shell",
-            "key": "{#36}│ ├─{#} {#35}󱆃 SHL  ",
-            "format": " {#37}  {pretty-name} {version}"
+            "key": "{#145}  Shell{#}",
+            "format": " {#252}{pretty-name} {version}{#}"
         },
+
         {
             "type": "disk",
             "folders": "/",
-            "key": "{#36}│ └─{#} {#35} AGE  ",
-            "format": " {#37}  {days} days"
+            "key": "{#145}󰋊  Root{#}",
+            "format": " {#252}{size-used} / {size-total} ({size-percentage}){#}"
         },
+
         {
             "type": "custom",
-            "format": "{#36}└───────────────────────────────────────────────────────────────────{#}"
+            "format": ""
         },
+
         {
             "type": "custom",
-            "format": "{#35}┌── // VISUAL_DREAM [SIGHT]{#}"
+            "format": "{#240}──────────────────────────────────────────────────────────────{#}"
         },
+
+        {
+            "type": "custom",
+            "format": "{#223}Workspace{#}"
+        },
+
         {
             "type": "wm",
-            "key": "{#35}│ ├─{#} {#36} WM   ",
-            "format": " {#37}  {pretty-name} {version} ({protocol-name})"
+            "key": "{#145}  WM{#}",
+            "format": " {#252}{pretty-name} ({protocol-name}){#}"
         },
+
         {
             "type": "terminal",
-            "key": "{#35}│ ├─{#} {#36} TRM  ",
-            "format": " {#37}  {pretty-name} {version}"
+            "key": "{#145}  Terminal{#}",
+            "format": " {#252}{pretty-name}{#}"
         },
+
         {
             "type": "terminalfont",
-            "key": "{#35}│ ├─{#} {#36}󰛖 FNT  ",
-            "format": " {#37}  {combined}"
+            "key": "{#145}󰛖  Font{#}",
+            "format": " {#252}{combined}{#}"
         },
+
         {
             "type": "uptime",
-            "key": "{#35}│ ├─{#} {#36}󱎫 UPT  ",
-            "format": " {#37}  {formatted}"
+            "key": "{#145}󱎫  Session{#}",
+            "format": " {#252}{formatted}{#}"
         },
+
+        {
+            "type": "custom",
+            "key": "{#145}󰔎  Theme{#}",
+            "format": " {#252}Rain Cabin{#}"
+        },
+
         {
             "type": "media",
-            "key": "{#35}│ └─{#} {#36}󰝚 MSG  ",
-            "format": " {#37}  {artist} - {title}"
+            "key": "{#145}󰝚  Playing{#}",
+            "format": " {#252}{artist} — {title}{#}"
         },
+
         {
             "type": "custom",
-            "format": "{#35}└───────────────────────────────────────────────────────────────────{#}"
+            "format": ""
         },
+
         {
             "type": "custom",
-            "format": "{#33}┌── // PULSE_ENGINE [HEART]{#}"
+            "format": "{#240}──────────────────────────────────────────────────────────────{#}"
         },
+
+        {
+            "type": "custom",
+            "format": "{#223}Machine{#}"
+        },
+
         {
             "type": "cpu",
-            "key": "{#33}│ ├─{#} {#1;31} CPU  ",
-            "format": " {#37}  {name} @ {freq-base}"
+            "key": "{#145}  CPU{#}",
+            "format": " {#252}{name}{#}"
         },
+
         {
             "type": "gpu",
-            "key": "{#33}│ ├─{#} {#1;31}󰢮 GPU  ",
-            "format": " {#37}  {name}"
+            "key": "{#145}󰢮  GPU{#}",
+            "format": " {#252}{name}{#}"
         },
-        {
-            "type": "disk",
-            "key": "{#33}│ ├─{#} {#1;31}󰋊 DSK  ",
-            "format": " {#37}  {size-used} / {size-total} ({size-percentage})"
-        },
+
         {
             "type": "memory",
-            "key": "{#33}│ └─{#} {#1;31} RAM  ",
-            "format": " {#37}  {used} / {total} ({percentage})"
+            "key": "{#145}  Memory{#}",
+            "format": " {#252}{used} / {total} ({percentage}){#}"
         },
+
+        {
+            "type": "disk",
+            "key": "{#145}󰋊  Storage{#}",
+            "format": " {#252}{size-used} / {size-total} ({size-percentage}){#}"
+        },
+
         {
             "type": "custom",
-            "format": "{#33}└───────────────────────────────────────────────────────────────────{#}"
-        },
-        // "break",
-        // {
-        //     "type": "custom",
-        //     "format": " {#90}  {#31}  {#35}  {#33}  {#34}  {#35}  {#36}  {#37}  {#38}  {#39}         {#38}  {#37}  {#36}  {#35}  {#34}  {#33}  {#35}  {#31}  {#90} "
-        // }
+            "format": "{#240}──────────────────────────────────────────────────────────────{#}"
+        }
     ]
 }

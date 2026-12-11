@@ -1,0 +1,30 @@
+Rain Cabin Design System
+
+Palette
+-------
+Background      #1d1e28
+Surface         #292b37
+Surface Light   #343746
+Text            #d9d5d2
+Muted Text      #9da3b3
+Accent          #d8d0c8
+Warning         #c4b08b
+Critical        #b07d7d
+
+Corner Radius
+-------------
+Windows         18px
+Cards           14px
+Controls        10–12px
+
+Spacing
+-------
+Outer           24px
+Section         18px
+Module          12px
+Compact         6px
+
+Animation
+---------
+Duration        180ms
+Curve           ease-out

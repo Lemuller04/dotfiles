@@ -5,9 +5,10 @@ fullscreen = false
 # Initial tool to use (arrow is usually best for quick notes)
 initial-tool = "arrow"
 
-# Behavior: Exit immediately after you copy or save
+# Exit immediately after copy/save
 early-exit = true
-early-exit-save-as = true
+
+# early-exit-save-as = true  # removed in newer Satty
 
 # The command Satty uses to talk to your clipboard
 copy-command = "wl-copy"

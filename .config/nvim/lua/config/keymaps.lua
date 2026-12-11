@@ -5,3 +5,8 @@ end, { desc = "Open diagnostics in float" })
 vim.keymap.set("n", "<leader>cf", function()
 	require("conform").format({ lsp_format = "fallback" })
 end, { desc = "Format current file" })
+
+vim.keymap.set("n", "<leader>B", function()
+	vim.opt.spell = not vim.opt.spell
+	print("Spell check: " .. tostring(vim.opt.spell:get()))
+end, { desc = "Toggle spell checking" })

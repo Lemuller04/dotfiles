@@ -1,0 +1,8 @@
+require("animations")
+require("input")
+require("keybinds")
+require("layout")
+require("monitors")
+require("start")
+require("theme")
+require("window-rules")

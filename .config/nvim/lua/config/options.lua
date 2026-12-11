@@ -72,3 +72,5 @@ local my_theme = {
 		a = { bg = "#ebbcba", fg = colors.bg, gui = "bold" },
 	},
 }
+
+vim.opt.conceallevel = 1

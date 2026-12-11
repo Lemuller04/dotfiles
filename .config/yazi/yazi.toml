@@ -1,0 +1,15 @@
+[manager]
+prepend_keymap = [
+  { on = "y", run = [ "shell 'wl-copy --type image/png < \"$@\"' --confirm", "yank" ], desc = "Yank image and copy to clipboard" }
+]
+show_hidden = true
+show_symlink = true
+
+sort_by = "natural"
+sort_sensitive = false
+sort_reverse = false
+sort_dir_first = true
+
+linemode = "size"
+
+show_icons = true

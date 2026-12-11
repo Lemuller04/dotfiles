@@ -1,0 +1,244 @@
+/* ==========================================================
+ * Rain Cabin
+ * Rofi Theme
+ * ========================================================== */
+
+* {
+
+    /* ---------- Palette ---------- */
+
+    bg:              #1d1e28;
+    surface:         #292b37;
+    surface-light:   #343746;
+
+    fg:              #d9d5d2;
+    fg-muted:        #9da3b3;
+
+    border:          #505462;
+
+    accent:          #d8d0c8;
+
+    warning:         #c4b08b;
+
+    critical:        #b07d7d;
+
+    background-color: transparent;
+    text-color: @fg;
+
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+}
+
+
+/* ==========================================================
+ * Window
+ * ========================================================== */
+
+window {
+
+    width: 700px;
+    height: 520px;
+
+    background-color: rgba(29,30,40,0.95);
+
+    border: 1px;
+    border-color: rgba(185,190,202,0.12);
+
+    border-radius: 18px;
+}
+
+
+/* ==========================================================
+ * Layout
+ * ========================================================== */
+
+mainbox {
+
+    children: [
+        "inputbar",
+        "listview"
+    ];
+
+    spacing: 18px;
+
+    padding: 24px;
+}
+
+
+/* ==========================================================
+ * Search Bar
+ * ========================================================== */
+
+inputbar {
+
+    background-color: rgba(41,43,55,0.65);
+
+    border: 1px;
+    border-color: rgba(216,208,200,0.08);
+
+    border-radius: 12px;
+
+    padding: 14px;
+
+    children: [
+        "prompt",
+        "entry"
+    ];
+}
+
+
+prompt {
+
+    text-color: @fg-muted;
+
+    margin: 0 12px 0 8px;
+
+    vertical-align: 0.5;
+}
+
+
+entry {
+
+    placeholder: "Input...";
+
+    placeholder-color: @fg-muted;
+
+    vertical-align: 0.5;
+}
+
+
+/* ==========================================================
+ * List
+ * ========================================================== */
+
+listview {
+
+    columns: 1;
+
+    lines: 8;
+
+    spacing: 6;
+
+    scrollbar: false;
+
+    dynamic: true;
+}
+
+
+/* ==========================================================
+ * Entries
+ * ========================================================== */
+
+element {
+
+    padding: 12px;
+
+    border-radius: 12px;
+}
+
+
+element normal.normal {
+
+    background-color: transparent;
+}
+
+
+element alternate.normal {
+
+    background-color: transparent;
+}
+
+
+element selected.normal {
+
+    background-color: rgba(216,208,200,0.08);
+
+    border: 1px;
+
+    border-color: rgba(216,208,200,0.18);
+}
+
+
+element-text {
+
+    vertical-align: 0.5;
+}
+
+
+element-text selected.normal {
+
+    text-color: @fg;
+}
+
+
+element-icon {
+
+    size: 26px;
+
+    margin: 0 14px 0 0;
+}
+
+
+/* ==========================================================
+ * Modes
+ * ========================================================== */
+
+mode-switcher {
+
+    enabled: false;
+}
+
+
+/* ==========================================================
+ * Message
+ * ========================================================== */
+
+message {
+
+    margin: 0 0 8px 0;
+
+    padding: 8px 12px;
+
+    border-radius: 10px;
+
+    background-color: rgba(41,43,55,0.45);
+}
+
+
+textbox {
+
+    text-color: @fg-muted;
+}
+
+
+/* ==========================================================
+ * Scrollbar
+ * ========================================================== */
+
+scrollbar {
+
+    handle-width: 4px;
+
+    handle-color: rgba(216,208,200,0.10);
+
+    border-radius: 4px;
+}
+
+
+/* ==========================================================
+ * Error Messages
+ * ========================================================== */
+
+error-message {
+
+    background-color: rgba(176,125,125,0.12);
+
+    border: 1px;
+
+    border-color: rgba(176,125,125,0.25);
+
+    border-radius: 12px;
+
+    padding: 14px;
+}
